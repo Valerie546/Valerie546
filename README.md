@@ -22,23 +22,17 @@ Outside client work, I give back to the Salesforce community: I mentor new learn
 
 ## ☁️ Salesforce
 
-| Project | What it is | Built with |
-|---|---|---|
-| **Talvora HR** *(private, available on request)* | End-to-end HR system: hiring, onboarding, leave, attendance, payroll, performance and exits, with a home screen for each role and country-specific tax and leave rules | Flows, custom objects, permission sets, reports and dashboards (no code) |
-| [Leave Management System](https://github.com/Valerie546/Salesforce-Leave-Management-System) | Employee leave requests with a manager approval app and an HR dashboard page | Screen flows, Lightning apps and pages, custom objects |
-| [Salesforce SQL Migration Tool](https://github.com/Valerie546/salesforce-sql-migration-tool) | Command-line tool to move data between Salesforce and SQL Server or SQLite, and run SOQL from the terminal | Python, Salesforce REST API, SQL |
+- **Talvora HR**
+- [Leave Management System](https://github.com/Valerie546/Salesforce-Leave-Management-System)
+- [Salesforce SQL Migration Tool](https://github.com/Valerie546/salesforce-sql-migration-tool)
 
 ## 🤝 CRM
 
-| Project | What it is | Built with |
-|---|---|---|
-| [Meridian Pathways](https://github.com/Valerie546/salesforce-marketing-campaign-crm-Meridian-Pathways-) | Marketing lead capture, routing, opportunity and complaint handling for a consultancy | Salesforce Sites, Flows, queues, validation rules, permission sets, reports |
+- [Meridian Pathways](https://github.com/Valerie546/salesforce-marketing-campaign-crm-Meridian-Pathways-)
 
 ## 💰 Financial Analytics
 
-| Project | What it is | Built with |
-|---|---|---|
-| [Automotive Finance Dashboard](https://github.com/Valerie546/automotive-finance-dashboard) | Dealership finance analytics: revenue, profitability, inventory, branch and salesperson performance | SQL Server, Power BI, DAX |
+- [Automotive Finance Dashboard](https://github.com/Valerie546/automotive-finance-dashboard)
 
 ## 📊 Data Science
 
