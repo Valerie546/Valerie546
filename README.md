@@ -23,16 +23,16 @@ Outside client work, I give back to the Salesforce community: I mentor new learn
 ## ☁️ Salesforce
 
 - **Talvora HR**
-- [Leave Management System](https://github.com/Valerie546/Salesforce-Leave-Management-System)
-- [Salesforce SQL Migration Tool](https://github.com/Valerie546/salesforce-sql-migration-tool)
+- **Leave Management System**
+- **Salesforce SQL Migration Tool**
 
 ## 🤝 CRM
 
-- [Meridian Pathways](https://github.com/Valerie546/salesforce-marketing-campaign-crm-Meridian-Pathways-)
+- **Meridian Pathways**
 
 ## 💰 Financial Analytics
 
-- [Automotive Finance Dashboard](https://github.com/Valerie546/automotive-finance-dashboard)
+- **Automotive Finance Dashboard**
 
 ## 📊 Data Science
 
@@ -75,5 +75,7 @@ Outside client work, I give back to the Salesforce community: I mentor new learn
 - **BBA, Banking and Finance**, Valley View University
 
 ---
+
+Source code for these projects is private and available on request.
 
 I'm open to Salesforce, CRM and ERP projects and data analytics work. If you have a process that needs fixing or a system that needs setting up, I'd be glad to talk.
